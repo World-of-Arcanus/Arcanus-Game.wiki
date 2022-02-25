@@ -11,10 +11,10 @@ Game Controls
 | ------------------- | ---------- | --------------------------------------------------- |
 | Left Mouse Button   | Game       | Hold to destroy a block / Click to attack           | 
 | Middle Mouse Button | Game       | Click to pickup a block from the ground             |
-| Right Mouse         | Game       | Click to place a new block or use an item           |
+| Right Mouse Button  | Game       | Click to place a new block or use an item           |
 | Left Mouse Button   | Inventory  | Click to add the item to your hotbar                |
 | Left Mouse Button   | Hotbar     | Click to drag / drop the item from your hotbar      |
-| Right Mouse         | Hotbar     | Click to remove the item from your hotbar           |
+| Right Mouse Button  | Hotbar     | Click to remove the item from your hotbar           |
 | W                   | Game       | Move Forward                                        |
 | S                   | Game       | Move Back                                           |
 | A                   | Game       | Move Left                                           |
