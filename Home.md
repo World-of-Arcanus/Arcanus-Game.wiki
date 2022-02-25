@@ -2,7 +2,7 @@
 
 Arcanus is a 3D world that is generated differently every time you create a new game.
 
-There is no story (yet) and instead, you must rely on roleplaying or your building skills to bring life to the game.
+There is no story (yet) and instead, you must rely on roleplaying or your building skills to bring the game to life.
 
 Game Controls
 -------------
